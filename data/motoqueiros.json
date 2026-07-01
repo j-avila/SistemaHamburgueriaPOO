@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "Zeca Entregas",
+    "telefone": "38911110000",
+    "bairros": [
+      "Centro",
+      "Bela Vista",
+      "Jardins"
+    ],
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "nome": "Marcos Silva",
+    "telefone": "38922220000",
+    "bairros": [
+      "Samba",
+      "Centro"
+    ],
+    "disponivel": false
+  }
+]

@@ -1,0 +1,11 @@
+# Arquivos compilados
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+*.class
+
+# Pastas de configuração local do NetBeans
+/nbproject/private/
+/nbproject/Makefile-*.mk
+/nbproject/Package-*.bash

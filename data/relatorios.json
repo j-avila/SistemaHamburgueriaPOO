@@ -1,0 +1,65 @@
+[
+  {
+    "dataInicio": "2026-06-01",
+    "dataFim": "2026-06-15",
+    "totalPedidos": 150,
+    "totalArrecadado": 5250.00,
+    "ticketMedio": 35.00,
+    "pedidos": [
+      {
+        "id": 101,
+        "dataPedido": "2026-06-01",
+        "horarioPedido": "19:30:00",
+        "status": "ENTREGUE",
+        "itens": [
+          {
+            "produto": {
+              "id": 1,
+              "nome": "X-Burguer Tradicional",
+              "valor": 25.0,
+              "ingredientes": []
+            },
+            "quantidade": 2,
+            "adicionais": []
+          }
+        ],
+        "cliente": {
+          "id": 1,
+          "nome": "Carlos Silva",
+          "telefone": "38999991111",
+          "endereco": {
+            "rua": "Rua A",
+            "numero": "10",
+            "bairro": "Centro"
+          }
+        },
+        "enderecoEntrega": {
+          "rua": "Rua A",
+          "numero": "10",
+          "bairro": "Centro"
+        },
+        "formaPagamento": "PIX"
+      }
+    ],
+    "produtosMaisVendidos": [
+      [
+        {
+          "id": 1,
+          "nome": "X-Burguer Tradicional",
+          "valor": 25.0,
+          "ingredientes": []
+        },
+        100
+      ],
+      [
+        {
+          "id": 2,
+          "nome": "Combo Cyberpunk Duplo",
+          "valor": 45.0,
+          "ingredientes": []
+        },
+        50
+      ]
+    ]
+    }
+]

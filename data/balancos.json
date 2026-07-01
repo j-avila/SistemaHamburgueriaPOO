@@ -1,0 +1,22 @@
+[
+  {
+    "receita": 15000.00,
+    "custo": 8500.00,
+    "lucro": 6500.00,
+    "totalRetido": 14200.00,
+    "totalDevolvido": 800.00,
+    "qtdCancelamentos": 12,
+    "dataInicio": "2026-05-01",
+    "dataFim": "2026-05-31"
+  },
+  {
+    "receita": 8000.00,
+    "custo": 4000.00,
+    "lucro": 4000.00,
+    "totalRetido": 7800.00,
+    "totalDevolvido": 200.00,
+    "qtdCancelamentos": 3,
+    "dataInicio": "2026-06-01",
+    "dataFim": "2026-06-15"
+  }
+]

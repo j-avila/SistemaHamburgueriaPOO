@@ -1,0 +1,54 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'/home/jose/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+25
+-sourcepath
+'/home/jose/NetBeansProjects/sistemaHamburgueria/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'sistemaHamburgueria 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'sistemaHamburgueria 1.0-SNAPSHOT API'
+poo.sistemahamburgueria
+poo.sistemahamburgueria.jsons
+poo.sistemahamburgueria.entidades
+poo.sistemahamburgueria.comparators
+poo.sistemahamburgueria.presentation
+poo.sistemahamburgueria.services
+poo.sistemahamburgueria.exceptions
+/home/jose/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar = 1673019840000
+/home/jose/NetBeansProjects/sistemaHamburgueria/src/main/java = 1781483518115
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/tag-search-index.js = 1781493717182
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/package-search-index.js = 1781493717179
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/overview-tree.html = 1781493717137
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/module-search-index.js = 1781493717179
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/index.html = 1781493717139
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/serialized-form.html = 1781493716964
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/overview-summary.html = 1781493717228
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/search.html = 1781493717226
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/help-doc.html = 1781493717231
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/element-list = 1781493716908
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/allclasses-index.html = 1781493717177
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/member-search-index.js = 1781493717181
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/index-all.html = 1781493717224
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/type-search-index.js = 1781493717180
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/allpackages-index.html = 1781493717178
+/home/jose/NetBeansProjects/sistemaHamburgueria/target/reports/apidocs/javadoc.sh = 1781493624574

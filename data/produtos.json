@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "nome": "X-Burguer Clássico",
+    "descricao": "Pão, carne bovina 150g e queijo prato",
+    "valor": 28.50,
+    "ingredientes": [
+      {
+        "id": 1,
+        "nome": "Pão de Hambúrguer",
+        "qtdAtual": 100.0,
+        "qtdMinima": 20.0,
+        "unidadeMedida": "UN"
+      },
+      {
+        "id": 2,
+        "nome": "Carne Bovina 150g",
+        "qtdAtual": 50.0,
+        "qtdMinima": 10.0,
+        "unidadeMedida": "UN"
+      },
+      {
+        "id": 3,
+        "nome": "Queijo Prato",
+        "qtdAtual": 3.0,
+        "qtdMinima": 1.0,
+        "unidadeMedida": "KG"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "X-Bacon Turbinado",
+    "descricao": "Pão brioche, duas carnes bovinas, muito bacon e cheddar",
+    "valor": 39.90,
+    "ingredientes": [
+      {
+        "id": 4,
+        "nome": "Pão Brioche",
+        "qtdAtual": 80.0,
+        "qtdMinima": 15.0,
+        "unidadeMedida": "UN"
+      },
+      {
+        "id": 2,
+        "nome": "Carne Bovina 150g",
+        "qtdAtual": 50.0,
+        "qtdMinima": 10.0,
+        "unidadeMedida": "UN"
+      },
+      {
+        "id": 5,
+        "nome": "Bacon em Tiras",
+        "qtdAtual": 5.0,
+        "qtdMinima": 2.0,
+        "unidadeMedida": "KG"
+      },
+      {
+        "id": 6,
+        "nome": "Queijo Cheddar Fatiado",
+        "qtdAtual": 2.5,
+        "qtdMinima": 0.5,
+        "unidadeMedida": "KG"
+      }
+    ]
+  }
+]

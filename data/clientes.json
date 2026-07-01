@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "nome": "Cliente Teste 1",
+    "telefone": "3899999001",
+    "endereco": {
+      "logradouro": "Rua 1",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 1,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 2,
+    "nome": "Cliente Teste 2",
+    "telefone": "3899999002",
+    "endereco": {
+      "logradouro": "Rua 2",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 2,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 3,
+    "nome": "Cliente Teste 3",
+    "telefone": "3899999003",
+    "endereco": {
+      "logradouro": "Rua 3",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 3,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 4,
+    "nome": "Cliente Teste 4",
+    "telefone": "3899999004",
+    "endereco": {
+      "logradouro": "Rua 4",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 4,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 5,
+    "nome": "Cliente Teste 5",
+    "telefone": "3899999005",
+    "endereco": {
+      "logradouro": "Rua 5",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 5,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 6,
+    "nome": "Cliente Teste 6",
+    "telefone": "3899999006",
+    "endereco": {
+      "logradouro": "Rua 6",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 6,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 7,
+    "nome": "Cliente Teste 7",
+    "telefone": "3899999007",
+    "endereco": {
+      "logradouro": "Rua 7",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 7,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 8,
+    "nome": "Cliente Teste 8",
+    "telefone": "3899999008",
+    "endereco": {
+      "logradouro": "Rua 8",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 8,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 9,
+    "nome": "Cliente Teste 9",
+    "telefone": "3899999009",
+    "endereco": {
+      "logradouro": "Rua 9",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 9,
+    "ultimaDataPedido": "2026-06-23"
+  },
+  {
+    "id": 10,
+    "nome": "Cliente Teste 10",
+    "telefone": "38999990010",
+    "endereco": {
+      "logradouro": "Rua 10",
+      "numero": "10",
+      "bairro": "Centro",
+      "complemento": ""
+    },
+    "ultimoPedidoId": 10,
+    "ultimaDataPedido": "2026-06-23"
+  }
+]

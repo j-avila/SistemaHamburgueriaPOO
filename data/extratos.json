@@ -1,0 +1,566 @@
+[
+  {
+    "id": 1,
+    "pedido": {
+      "id": 1,
+      "cliente": {
+        "id": 1,
+        "nome": "Cliente Teste 1",
+        "telefone": "3899999001",
+        "endereco": {
+          "logradouro": "Rua 1",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 1,
+            "nome": "X-Burguer Clássico",
+            "descricao": "descrição",
+            "valor": 25.0,
+            "ingredientes": []
+          },
+          "quantidade": 2,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 1",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.148647956",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 50.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 2,
+    "pedido": {
+      "id": 2,
+      "cliente": {
+        "id": 2,
+        "nome": "Cliente Teste 2",
+        "telefone": "3899999002",
+        "endereco": {
+          "logradouro": "Rua 2",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 2,
+            "nome": "Combo Cyberpunk Duplo",
+            "descricao": "descrição",
+            "valor": 45.0,
+            "ingredientes": []
+          },
+          "quantidade": 1,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 2",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.176874746",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 45.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 3,
+    "pedido": {
+      "id": 3,
+      "cliente": {
+        "id": 3,
+        "nome": "Cliente Teste 3",
+        "telefone": "3899999003",
+        "endereco": {
+          "logradouro": "Rua 3",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 1,
+            "nome": "X-Burguer Clássico",
+            "descricao": "descrição",
+            "valor": 25.0,
+            "ingredientes": []
+          },
+          "quantidade": 2,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 3",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "PIX",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.181307",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 50.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 4,
+    "pedido": {
+      "id": 4,
+      "cliente": {
+        "id": 4,
+        "nome": "Cliente Teste 4",
+        "telefone": "3899999004",
+        "endereco": {
+          "logradouro": "Rua 4",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 2,
+            "nome": "Combo Cyberpunk Duplo",
+            "descricao": "descrição",
+            "valor": 45.0,
+            "ingredientes": []
+          },
+          "quantidade": 1,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 4",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.187881659",
+      "status": "CANCELADO"
+    },
+    "valorTotal": 45.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 5,
+    "pedido": {
+      "id": 4,
+      "cliente": {
+        "id": 4,
+        "nome": "Cliente Teste 4",
+        "telefone": "3899999004",
+        "endereco": {
+          "logradouro": "Rua 4",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 2,
+            "nome": "Combo Cyberpunk Duplo",
+            "descricao": "descrição",
+            "valor": 45.0,
+            "ingredientes": []
+          },
+          "quantidade": 1,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 4",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.187881659",
+      "status": "CANCELADO"
+    },
+    "valorTotal": 45.0,
+    "valorRetido": 15.749999999999998,
+    "valorDevolvido": 29.25,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": true
+  },
+  {
+    "id": 6,
+    "pedido": {
+      "id": 5,
+      "cliente": {
+        "id": 5,
+        "nome": "Cliente Teste 5",
+        "telefone": "3899999005",
+        "endereco": {
+          "logradouro": "Rua 5",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 1,
+            "nome": "X-Burguer Clássico",
+            "descricao": "descrição",
+            "valor": 25.0,
+            "ingredientes": []
+          },
+          "quantidade": 2,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 5",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.198093667",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 50.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 7,
+    "pedido": {
+      "id": 6,
+      "cliente": {
+        "id": 6,
+        "nome": "Cliente Teste 6",
+        "telefone": "3899999006",
+        "endereco": {
+          "logradouro": "Rua 6",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 2,
+            "nome": "Combo Cyberpunk Duplo",
+            "descricao": "descrição",
+            "valor": 45.0,
+            "ingredientes": []
+          },
+          "quantidade": 1,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 6",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "PIX",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.204278687",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 45.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 8,
+    "pedido": {
+      "id": 7,
+      "cliente": {
+        "id": 7,
+        "nome": "Cliente Teste 7",
+        "telefone": "3899999007",
+        "endereco": {
+          "logradouro": "Rua 7",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 1,
+            "nome": "X-Burguer Clássico",
+            "descricao": "descrição",
+            "valor": 25.0,
+            "ingredientes": []
+          },
+          "quantidade": 2,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 7",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.212281354",
+      "status": "CANCELADO"
+    },
+    "valorTotal": 50.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 9,
+    "pedido": {
+      "id": 7,
+      "cliente": {
+        "id": 7,
+        "nome": "Cliente Teste 7",
+        "telefone": "3899999007",
+        "endereco": {
+          "logradouro": "Rua 7",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 1,
+            "nome": "X-Burguer Clássico",
+            "descricao": "descrição",
+            "valor": 25.0,
+            "ingredientes": []
+          },
+          "quantidade": 2,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 7",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.212281354",
+      "status": "CANCELADO"
+    },
+    "valorTotal": 50.0,
+    "valorRetido": 17.5,
+    "valorDevolvido": 32.5,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": true
+  },
+  {
+    "id": 10,
+    "pedido": {
+      "id": 8,
+      "cliente": {
+        "id": 8,
+        "nome": "Cliente Teste 8",
+        "telefone": "3899999008",
+        "endereco": {
+          "logradouro": "Rua 8",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 2,
+            "nome": "Combo Cyberpunk Duplo",
+            "descricao": "descrição",
+            "valor": 45.0,
+            "ingredientes": []
+          },
+          "quantidade": 1,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 8",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.225385953",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 45.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 11,
+    "pedido": {
+      "id": 9,
+      "cliente": {
+        "id": 9,
+        "nome": "Cliente Teste 9",
+        "telefone": "3899999009",
+        "endereco": {
+          "logradouro": "Rua 9",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 1,
+            "nome": "X-Burguer Clássico",
+            "descricao": "descrição",
+            "valor": 25.0,
+            "ingredientes": []
+          },
+          "quantidade": 2,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 9",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "PIX",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.229376528",
+      "status": "ENTREGUE"
+    },
+    "valorTotal": 50.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  },
+  {
+    "id": 12,
+    "pedido": {
+      "id": 10,
+      "cliente": {
+        "id": 10,
+        "nome": "Cliente Teste 10",
+        "telefone": "38999990010",
+        "endereco": {
+          "logradouro": "Rua 10",
+          "numero": "10",
+          "bairro": "Centro",
+          "complemento": ""
+        },
+        "ultimoPedidoId": -1
+      },
+      "itens": [
+        {
+          "produto": {
+            "id": 2,
+            "nome": "Combo Cyberpunk Duplo",
+            "descricao": "descrição",
+            "valor": 45.0,
+            "ingredientes": []
+          },
+          "quantidade": 1,
+          "adicionais": []
+        }
+      ],
+      "enderecoEntrega": {
+        "logradouro": "Rua 10",
+        "numero": "10",
+        "bairro": "Centro",
+        "complemento": ""
+      },
+      "formaPagamento": "CARTAO_DEBITO",
+      "dataPedido": "2026-06-23",
+      "horarioPedido": "19:20:34.234804652",
+      "status": "NA_FILA"
+    },
+    "valorTotal": 45.0,
+    "valorRetido": 0.0,
+    "valorDevolvido": 0.0,
+    "dataEmissao": "2026-06-23",
+    "nomeEmpresa": "Hamburgueria",
+    "cancelado": false
+  }
+]
